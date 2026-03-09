@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ultimate Weather App</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+    <div class="app">
+
+        <h1 class="title">Weather App</h1>
+
+        <!-- Search Box -->
+        <div class="search">
+            <input id="cityInput" placeholder="Search city...">
+            <button onclick="getWeather()">Search</button>
+            <button onclick="getLocationWeather()">Use My Location</button>
+        </div>
+
+        <!-- Loading Spinner -->
+        <div id="loader" class="hidden">Loading...</div>
+
+        <!-- Weather Card -->
+        <div class="weather-card hidden" id="weatherCard">
+            <h2 id="city"></h2>
+            <img id="icon">
+            <h1 id="temp"></h1>
+            <p id="desc"></p>
+            <div class="extra">
+                <div>
+                    <p>Humidity</p>
+                    <h3 id="humidity"></h3>
+                </div>
+                <div>
+                    <p>Wind</p>
+                    <h3 id="wind"></h3>
+                </div>
+                <div>
+                    <p>Feels Like</p>
+                    <h3 id="feels"></h3>
+                </div>
+            </div>
+        </div>
+
+        <!-- 7-Day Forecast -->
+        <div class="forecast" id="forecast"></div>
+
+    </div>
+
+    <script src="./script.js"></script>
+</body>
+
+</html>
